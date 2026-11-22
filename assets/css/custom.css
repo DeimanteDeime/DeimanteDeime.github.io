@@ -1,0 +1,125 @@
+
+body {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Trebuchet MS", sans-serif;
+    color: #495563;
+    font-weight: bold;
+}
+
+p {
+    font-size: 16px;
+    line-height: normal;
+    color: #252930;
+}
+
+button {
+    background-color: #2e3236;
+    color: aliceblue;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+}
+
+button:hover {
+    background-color: #b277b5;
+    cursor: pointer;
+}
+
+a {
+    color: #616f7d;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #b577b5;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #3a4452;
+}
+
+
+
+.contact .php-email-form button[type="submit"] {
+    background-color: #2e3236;
+    color: aliceblue;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+}
+
+.contact .php-email-form button[type="submit"]:hover {
+    background-color: #b277b5;
+    cursor: pointer;
+}
+
+
+.navmenu a,
+.navmenu a span {
+    color: #616f7d;
+}
+
+.navmenu a:hover,
+.navmenu a:hover span {
+    color: #b577b5;
+    text-decoration: underline;
+}
+
+.navmenu a:active,
+.navmenu a:active span {
+    color: #3a4452;
+}
+
+.services .service-item {
+    padding: 30px;
+    margin-bottom: 20px;
+    border: 5px solid #c782b2;
+    border-radius: 10px;
+}
+
+.skills .progress-bar {
+    background-color: #b277b5;
+    height: 12px;
+    transition: width 0.5s;
+}
+
+.scroll-top {
+    background-color: #b18fac;
+    width: 55px;
+    height: 55px;
+}
+
+.services ul {
+    list-style-type: square;
+    color: #86baed;
+}
+
+.services ol {
+    list-style-type: upper-roman;
+    color:#b277b5; 
+}
+
+.services ol ul {
+    list-style-type: circle;
+    color: #86baed; 
+}
+
+
+.services table {
+    width: 100%;
+}
+
+.services th {
+    background-color: #e09ed2;
+    color: aliceblue;
+    padding: 10px;
+}
+
+.services td {
+    border: 3px solid #616f7d;
+    padding: 10px;
+}
