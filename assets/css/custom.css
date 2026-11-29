@@ -123,3 +123,151 @@ a:active {
     border: 3px solid #616f7d;
     padding: 10px;
 }
+
+/* kanban board styles */
+
+.kanban-board {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.kanban-column {
+    flex: 1;
+    min-width: 250px;
+    background-color: #f2e8f0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.kanban-column h3 {
+    text-align: center;
+    font-size: 22px;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 2px solid #c782b2;
+    border-radius: 7px;
+}
+
+.skill-card h4 {
+    font-size: 18px;
+}
+
+.skill-card p {
+    margin-bottom: 5px;
+}
+
+/* XP Info Section Styles */
+.xp-info {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.xp-item {
+    flex: 1;
+    background-color: #f2e8f0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.xp-item h3 {
+    color: #b277b5;
+}
+/* XP Progress Bar */
+.xp-progress {
+    margin-bottom: 30px;
+}
+
+.xp-bar {
+    background-color: #e4e4e4;
+    height: 20px;
+    border-radius: 10px;
+}
+
+.xp-fill {
+    background-color: #b277b5;
+    width: 80%;
+    height: 100%;
+    border-radius: 10px;
+}
+/* Skill stats */
+.skill-stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.stat-item {
+    flex: 1;
+    background-color: #f2e8f0;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-item h3 {
+    color: #b277b5;
+}
+
+/* Services Animation*/
+.services {
+    background: linear-gradient(90deg, #7c5388, #6e87ec);
+    background-size: 300% 300%;
+    animation: gradientMove 3s infinite alternate;
+}
+
+@keyframes gradientMove { 
+    from {
+        background-position: left;
+    }
+
+    to {
+        background-position: right;
+    }
+}
+/* Shapes Animation */
+.shapes {
+    display: flex;
+    gap: 30px;
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    background-color: #b277b5;
+    border-radius: 50%;
+    animation: floating 2s infinite alternate;
+}
+
+.square {
+    width: 50px;
+    height: 50px;
+    background-color: #495563;
+    animation: rotating 4s infinite linear;
+}
+
+@keyframes floating {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes rotating {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
