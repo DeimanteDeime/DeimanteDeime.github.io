@@ -271,3 +271,9 @@ a:active {
         transform: rotate(360deg);
     }
 }
+
+#submitBtn:disabled,
+#submitBtn:disabled:hover {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
