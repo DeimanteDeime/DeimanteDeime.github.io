@@ -501,97 +501,65 @@
       <div class="xp-info">
 
     <div class="xp-item">
-        <h3>120 XP</h3>
+        <h3 id="totalXP">120 XP</h3>
         <p>Experience Points</p>
     </div>
 
     <div class="xp-item">
-        <h3>2</h3>
+        <h3 id="level">2</h3>
         <p>Level</p>
     </div>
 
     <div class="xp-item">
-        <h3>Trainee</h3>
+        <h3 id="rank">Trainee</h3>
         <p>Rank</p>
     </div>
 
 </div>
 <div class="xp-progress">
-    <h3>Progress to Level 3</h3>
-    <p>120 / 150 XP</p>
+    <h3 id="progressTitle">Progress to Level 3</h3>
+    <p id="progressText">120 / 150 XP</p>
 
     <div class="xp-bar">
-        <div class="xp-fill"></div>
+        <div class="xp-fill" id="progressBar"></div>
     </div>
 </div>
-
 <div class="skill-stats">
 
     <div class="stat-item">
-        <h3>6</h3>
+        <h3 id="totalSkills">6</h3>
         <p>Total Skills</p>
     </div>
 
     <div class="stat-item">
-        <h3>2</h3>
+        <h3 id="completedSkills">2</h3>
         <p>Completed Skills</p>
     </div>
 
     <div class="stat-item">
-        <h3>33.3%</h3>
+        <h3 id="completionRate">33.3%</h3>
         <p>Completion Rate</p>
     </div>
 
 </div>
 
-       <div class="kanban-board">
+         <div class="kanban-board">
 
-        <div class="kanban-column">
-            <h3>Planned</h3>
+         <div class="kanban-column">
+        <h3>Planned</h3>
+        <div id="planned"></div>
+           </div>
 
-            <div class="skill-card">
-                <h4>Deep Learning</h4>
-                <p>Status: Planned</p>
-                <p>70 XP</p>
-            </div>
+         <div class="kanban-column">
+        <h3>In Progress</h3>
+        <div id="inProgress"></div>
+          </div>
 
-            <div class="skill-card">
-                <h4>Computer Vision</h4>
-                <p>Status: Planned</p>
-                <p>60 XP</p>
-            </div>
-        </div>
+         <div class="kanban-column">
+        <h3>Completed</h3>
+        <div id="completed"></div>
+         </div>
 
-        <div class="kanban-column">
-            <h3>In Progress</h3>
-
-            <div class="skill-card">
-                <h4>Machine Learning</h4>
-                <p>Status: In Progress</p>
-                <p>80 XP</p>
-            </div>
-
-            <div class="skill-card">
-                <h4>C++</h4>
-                <p>Status: In Progress</p>
-                <p>50 XP</p>
-            </div>
-        </div>
-
-        <div class="kanban-column">
-            <h3>Completed</h3>
-
-            <div class="skill-card">
-                <h4>Python</h4>
-                <p>Status: Completed</p>
-                <p>70 XP</p>
-            </div>
-
-            <div class="skill-card">
-                <h4>HTML &amp; CSS</h4>
-                <p>Status: Completed</p>
-                <p>50 XP</p>
-            </div>
         </div>
 
     </div>
@@ -646,13 +614,13 @@
 
                 <div class="col-md-6">
                 <label for="firstName">First name</label>
-    <input type="text" id="firstName" class="form-control" pattern="\p{L}+" required>
-</div>
+        <input type="text" id="firstName" class="form-control" pattern="\p{L}+" required>
+          </div>
 
-<div class="col-md-6">
-    <label for="lastName">Last name</label>
-    <input type="text" id="lastName" class="form-control" pattern="\p{L}+" required>
-</div>
+         <div class="col-md-6">
+      <label for="lastName">Last name</label>
+      <input type="text" id="lastName" class="form-control" pattern="\p{L}+" required>
+        </div>
 
                 <div class="col-md-6">
                   <label for="email">Email address</label> 
